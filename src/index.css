@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #ede6d9;
+    color: #2f1f14;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Floating falling leaves and petals */
+@keyframes floatFall {
+  0% {
+    transform: translate3d(0, -20px, 0) rotate(0deg) scale(0.9);
+  }
+  30% {
+    transform: translate3d(28px, 32vh, 0) rotate(90deg) scale(1.05);
+  }
+  65% {
+    transform: translate3d(-20px, 68vh, 0) rotate(210deg) scale(0.95);
+  }
+  100% {
+    transform: translate3d(15px, 108vh, 0) rotate(360deg) scale(0.85);
+  }
+}
+
+.animate-float-fall {
+  animation: floatFall 14s linear infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #ede6d9;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4a956;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b3852b;
+}
