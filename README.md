@@ -20,7 +20,7 @@ Built with **React 19**, **Vite**, **Tailwind CSS**, and **Framer Motion**.
 - 🎀 **Interactive Ribbon-Cutting Ceremony**: Gatekeeper screen with traditional Indian entrance door, scissor cut chime, golden burst, and celebratory confetti.
 - 🎵 **Ceremonial Background Music**: Continuous traditional audio track with floating pill, spinning note indicator, and Web Audio API synthesizer fallback.
 - 🌸 **Ambient Floating Petals & Leaves**: Gentle marigold petals and sacred leaves drifting across the screen.
-- ॐ **Divine Blessing & Shayari**: `॥ श्री गणेशाय नमः ॥`, poetic couplet ("घर नहीं, सपनों का आशियाना है..."), and heartfelt invitation note.
+- ॐ **Divine Blessing & Ganesha Shloka**: `॥ श्री गणेशाय नमः ॥`, sacred shloka ("वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ..."), and heartfelt invitation note.
 - 📅 **Event Highlights & Calendar Sync**: 3-column card with 1-tap **Add to Google Calendar** integration.
 - ⏳ **Live Countdown Timer**: Real-time days, hours, minutes, and seconds countdown to **December 14, 2026, 10:00 AM**.
 - 🪔 **Ceremony Itinerary & Timeline**: Detailed rituals breakdown (Ganapati Pujan, Griha Pravesh Muhurtham, Havan & Katha, and Festive Feast).

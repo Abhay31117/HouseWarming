@@ -1,8 +1,8 @@
 export const invitationData = {
   header: {
     symbol: "॥ श्री गणेशाय नमः ॥",
-    shayariLine1: "घर नहीं, सपनों का आशियाना है,",
-    shayariLine2: "आपके आशीर्वाद से इसे सजाना है।",
+    shayariLine1: "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।",
+    shayariLine2: "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
     titleMain: "शुभ",
     titleScript: "गृह प्रवेश",
     titleSub: "Shubh Griha Pravesh"

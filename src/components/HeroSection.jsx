@@ -50,18 +50,18 @@ export default function HeroSection({ data }) {
         </p>
       </motion.div>
 
-      {/* Poetic Couplet / Shayari Card from Image */}
+      {/* Sacred Ganesha Shloka Card */}
       <motion.div
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.4 }}
-        className="mt-4 px-4 py-3 rounded-2xl bg-[#fffefb]/80 border border-[#e2c585]/60 shadow-xs max-w-md mx-auto backdrop-blur-xs"
+        className="mt-4 px-5 py-3.5 rounded-2xl bg-[#fffefb]/90 border border-[#e2c585]/70 shadow-xs max-w-md mx-auto backdrop-blur-xs"
       >
-        <p className="font-hindi text-base sm:text-lg text-[#3d2b1f] font-semibold leading-relaxed">
-          "{header.shayariLine1}"
+        <p className="font-hindi text-base sm:text-lg text-[#3d2b1f] font-bold leading-relaxed tracking-wide">
+          {header.shayariLine1}
         </p>
-        <p className="font-hindi text-base sm:text-lg text-[#7e5718] font-semibold leading-relaxed">
-          "{header.shayariLine2}"
+        <p className="font-hindi text-base sm:text-lg text-[#7e5718] font-bold leading-relaxed tracking-wide">
+          {header.shayariLine2}
         </p>
       </motion.div>
 
