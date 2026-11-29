@@ -4,7 +4,7 @@ import { X, Share2, Copy, Check, MessageSquare } from 'lucide-react';
 
 export default function ShareModal({ isOpen, onClose }) {
   const [copied, setCopied] = useState(false);
-  const currentUrl = typeof window !== 'undefined' ? window.location.href : 'https://shubh-nivas-housewarming.goinvity.com/';
+  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
 
   const shareText = `॥ श्री गणेशाय नमः ॥
 शुभ गृह प्रवेश - सादर आमंत्रण 🏡✨

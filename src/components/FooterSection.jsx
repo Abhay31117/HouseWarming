@@ -26,18 +26,10 @@ export default function FooterSection({ footer, onOpenShare }) {
         <span>आमंत्रण शेयर करें (Share Invitation)</span>
       </motion.button>
 
-      {/* Branding */}
+      {/* Branding / Credit */}
       <div className="pt-4 border-t border-[#e8dfcb]/80 w-full max-w-xs">
-        <p className="text-[10px] tracking-[0.2em] text-[#8c6729]/80 uppercase font-sans">
-          Powered By{' '}
-          <a
-            href={footer.brandUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold underline hover:text-[#5c4214] transition-colors"
-          >
-            {footer.brand}
-          </a>
+        <p className="text-[11px] tracking-[0.2em] text-[#8c6729]/90 uppercase font-sans font-semibold">
+          Created by <span className="font-bold text-[#3d2b1f]">Abhay</span>
         </p>
       </div>
     </footer>

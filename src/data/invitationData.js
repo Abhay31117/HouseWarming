@@ -103,7 +103,6 @@ export const invitationData = {
   footer: {
     closingHeading: "स्वागतकर्ता: प्रजापति परिवार",
     closingScript: "कृपया सपरिवार पधारकर हमें अनुग्रहीत करें",
-    brandUrl: "https://goinvity.com/",
-    brand: "GOINVITY"
+    creditText: "Created by Abhay"
   }
 };
