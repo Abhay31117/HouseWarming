@@ -11,11 +11,26 @@ export const invitationData = {
   hosts: {
     greeting: "सादर आमंत्रण",
     subHeading: "गृह प्रवेश एवं पूजा समारोह",
+    familyNames: "प्रजापति परिवार",
     tagline: "सपनों का नवगृह",
     para1: "माता पिता गुरु और ईश्वर की असीम कृपा एवं आप सभी के स्नेह से हम अपने नए घर में प्रवेश कर रहे हैं।",
     para2: "इस शुभ अवसर पर आयोजित गृह प्रवेश एवं पूजा समारोह में आपकी उपस्थिति हमारे लिए अत्यंत हर्ष एवं सौभाग्य का विषय होगी।",
     para3: "कृपया अपने परिवार सहित पधारकर नवगृह को अपने शुभ आशीर्वाद से धन्य करें।"
   },
+  contacts: [
+    {
+      name: "सर्वन प्रजापति",
+      phone: "8146650666",
+      telUrl: "tel:8146650666",
+      whatsappUrl: "https://wa.me/918146650666"
+    },
+    {
+      name: "अभय प्रजापति",
+      phone: "6284531117",
+      telUrl: "tel:6284531117",
+      whatsappUrl: "https://wa.me/916284531117"
+    }
+  ],
   eventDetails: [
     {
       id: "date",
@@ -86,7 +101,7 @@ export const invitationData = {
     }
   ],
   footer: {
-    closingHeading: "❖ आपकी उपस्थिति ही हमारा सौभाग्य है। ❖",
+    closingHeading: "स्वागतकर्ता: प्रजापति परिवार",
     closingScript: "कृपया सपरिवार पधारकर हमें अनुग्रहीत करें",
     brandUrl: "https://goinvity.com/",
     brand: "GOINVITY"

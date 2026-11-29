@@ -11,6 +11,7 @@ import CountdownTimer from './components/CountdownTimer';
 import ItinerarySection from './components/ItinerarySection';
 import VenueSection from './components/VenueSection';
 import GallerySection from './components/GallerySection';
+import ContactCard from './components/ContactCard';
 import FooterSection from './components/FooterSection';
 import ShareModal from './components/ShareModal';
 
@@ -87,6 +88,9 @@ export default function App() {
 
         {/* Glimpse of Our New Home Gallery */}
         <GallerySection gallery={invitationData.gallery} />
+
+        {/* Hosts & Contact Details from Card */}
+        <ContactCard contacts={invitationData.contacts} />
 
         {/* Footer & Share CTA */}
         <FooterSection

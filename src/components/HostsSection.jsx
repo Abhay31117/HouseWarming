@@ -46,6 +46,15 @@ export default function HostsSection({ hosts }) {
             {hosts.para3}
           </p>
         </div>
+
+        {/* Family Names */}
+        {hosts.familyNames && (
+          <div className="mt-4 pt-3 border-t border-[#f0e8d8] flex justify-center">
+            <span className="font-hindi text-base sm:text-lg font-bold text-[#8c6729] tracking-wider">
+              — {hosts.familyNames} —
+            </span>
+          </div>
+        )}
       </div>
     </motion.section>
   );
