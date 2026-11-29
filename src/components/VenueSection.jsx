@@ -36,7 +36,7 @@ export default function VenueSection({ venue }) {
           </p>
         </div>
 
-        {/* Action Buttons: Copy Address & Open in Maps */}
+        {/* Action Buttons: Copy Address, Google Maps & Apple Maps */}
         <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-5">
           <motion.button
             whileHover={{ scale: 1.03 }}
@@ -52,7 +52,7 @@ export default function VenueSection({ venue }) {
             ) : (
               <>
                 <Copy className="w-4 h-4 text-[#8c6729]" />
-                <span>पता कॉपी करें (Copy Address)</span>
+                <span>पता कॉपी करें</span>
               </>
             )}
           </motion.button>
@@ -66,8 +66,22 @@ export default function VenueSection({ venue }) {
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#616d48] hover:bg-[#525e3c] text-white text-xs sm:text-sm font-hindi font-bold tracking-wide transition-all shadow-xs"
           >
             <Navigation className="w-4 h-4" />
-            <span>गूगल मैप पर देखें (Get Directions)</span>
+            <span>Google Maps पर देखें</span>
           </motion.a>
+
+          {venue.appleMapsUrl && (
+            <motion.a
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              href={venue.appleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#f4eed9] hover:bg-[#eae1c5] text-[#3d2b1f] border border-[#e2c585]/70 text-xs sm:text-sm font-hindi font-bold tracking-wide transition-all shadow-xs"
+            >
+              <MapPin className="w-4 h-4 text-[#8c6729]" />
+              <span>Apple Maps</span>
+            </motion.a>
+          )}
         </div>
 
         {/* Embedded Google Map pointing to Phagwara */}

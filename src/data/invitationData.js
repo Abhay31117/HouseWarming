@@ -35,17 +35,19 @@ export const invitationData = {
       id: "venue",
       icon: "home",
       label: "स्थान",
-      value: "गली नंबर 4,",
-      subValue: "रतनपुरा, फगवाड़ा"
+      value: "34, New Model Town,",
+      subValue: "फगवाड़ा (पंजाब)"
     }
   ],
   eventDateISO: "2026-12-14T10:00:00+05:30",
-  calendarUrl: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%97%E0%A5%83%E0%A4%B9%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%87%E0%A4%B6%20%E0%A4%8F%E0%A4%B5%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9C%E0%A4%BE%20%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%B9&dates=20261214T043000Z/20261214T103000Z&details=%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE%20%E0%A4%AA%E0%A4%BF%E0%A4%A4%E0%A4%BE%20%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%20%E0%A4%94%E0%A4%B0%20%E0%A4%88%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%85%E0%A4%B8%E0%A5%80%E0%A4%AE%20%E0%A4%95%E0%A5%83%E0%A4%AA%E0%A4%BE%20%E0%A4%8F%E0%A4%B5%E0%A4%82%20%E0%A4%86%E0%A4%AA%20%E0%A4%B8%E0%A4%AD%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B9%20%E0%A4%B8%E0%A5%87%20%E0%A4%B9%E0%A4%AE%20%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%87%20%E0%A4%A8%E0%A4%8F%20%E0%A4%98%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%87%E0%A4%B6%20%E0%A4%95%E0%A4%B0%20%E0%A4%B0%E0%A4%B9%E0%A5%87%20%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A5%A4&location=%E0%A4%97%E0%A4%B2%E0%A5%80%20%E0%A4%A8%E0%A4%82%E0%A4%AC%E0%A4%B0%204%2C%20%E0%A4%B0%E0%A4%A4%E0%A4%A8%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%2C%20%E0%A4%AB%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A4%BE",
+  calendarUrl: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%97%E0%A5%83%E0%A4%B9%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%87%E0%A4%B6%20%E0%A4%8F%E0%A4%B5%E0%A4%82%20%E0%A4%AA%E0%A5%82%E0%A4%9C%E0%A4%BE%20%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%B9&dates=20261214T043000Z/20261214T103000Z&details=%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A4%BE%20%E0%A4%AA%E0%A4%BF%E0%A4%A4%E0%A4%BE%20%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%20%E0%A4%94%E0%A4%B0%20%E0%A4%88%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%85%E0%A4%B8%E0%A5%80%E0%A4%AE%20%E0%A4%95%E0%A5%83%E0%A4%AA%E0%A4%BE%20%E0%A4%8F%E0%A4%B5%E0%A4%82%20%E0%A4%86%E0%A4%AA%20%E0%A4%B8%E0%A4%AD%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B9%20%E0%A4%B8%E0%A5%87%20%E0%A4%B9%E0%A4%AE%20%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%87%20%E0%A4%A8%E0%A4%8F%20%E0%A4%98%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%87%E0%A4%B6%20%E0%A4%95%E0%A4%B0%20%E0%A4%B0%E0%A4%B9%E0%A5%87%20%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A5%A4&location=34%2C%20New%20Model%20Town%2C%20Phagwara%2C%20Punjab%20(31.208021%2C%2075.774233)",
   venueDetails: {
-    name: "हमारा नवगृह",
-    address: "गली नंबर 4, रतनपुरा, फगवाड़ा (पंजाब)",
-    googleMapsUrl: "https://maps.google.com/?q=Street+Number+4,+Ratanpura,+Phagwara",
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13650.31677353915!2d75.7600!3d31.2200!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a8149e39bf09d%3A0x2ff2520379893d77!2sPhagwara%2C%20Punjab!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
+    name: "34, New Model Town",
+    address: "34, New Model Town, फगवाड़ा (पंजाब)",
+    coordinates: "31.208021, 75.774233",
+    googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=31.208021,75.774233",
+    appleMapsUrl: "https://maps.apple.com/place?coordinate=31.208021,75.774233&name=34,%20New%20Model%20Town&map=explore",
+    mapEmbedUrl: "https://maps.google.com/maps?q=31.208021,75.774233&hl=hi&z=17&output=embed",
     diyaImage: "/decor/diya-leaf.jpg"
   },
   gallery: [
