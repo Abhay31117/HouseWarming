@@ -31,10 +31,10 @@ export default function CountdownTimer({ targetDate }) {
   }, [targetDate]);
 
   const units = [
-    { label: 'DAYS', value: timeLeft.days },
-    { label: 'HOURS', value: timeLeft.hours },
-    { label: 'MINUTES', value: timeLeft.minutes },
-    { label: 'SECONDS', value: timeLeft.seconds }
+    { hindi: 'दिन', en: 'DAYS', value: timeLeft.days },
+    { hindi: 'घंटे', en: 'HOURS', value: timeLeft.hours },
+    { hindi: 'मिनट', en: 'MINS', value: timeLeft.minutes },
+    { hindi: 'सेकंड', en: 'SECS', value: timeLeft.seconds }
   ];
 
   return (
@@ -50,24 +50,27 @@ export default function CountdownTimer({ targetDate }) {
         style={{ backgroundImage: `url('/backgrounds/countdown-bg.jpg')` }}
       >
         {/* Soft Warm Overlay */}
-        <div className="absolute inset-0 bg-[#2f1f14]/55 backdrop-blur-[2px] pointer-events-none" />
+        <div className="absolute inset-0 bg-[#2f1f14]/60 backdrop-blur-[2px] pointer-events-none" />
 
         <div className="relative z-10 text-white">
-          <p className="font-cinzel text-[10px] sm:text-xs tracking-[0.25em] text-[#fad77b] uppercase font-bold mb-3">
-            COUNTDOWN TO OUR NEW HOME
+          <p className="font-hindi text-xs sm:text-sm tracking-wider text-[#fad77b] uppercase font-bold mb-3">
+            गृह प्रवेश का शुभ समय • 14 दिसंबर 2026
           </p>
 
           <div className="grid grid-cols-4 gap-2 sm:gap-3 max-w-sm mx-auto">
             {units.map((unit) => (
               <div
-                key={unit.label}
+                key={unit.en}
                 className="flex flex-col items-center justify-center p-2 sm:p-3 rounded-2xl bg-[#fffefb]/15 border border-[#e2c585]/40 backdrop-blur-md"
               >
                 <span className="font-serif font-bold text-xl sm:text-3xl text-[#fffdfa] leading-none">
                   {String(unit.value).padStart(2, '0')}
                 </span>
-                <span className="font-sans text-[8px] sm:text-[10px] tracking-wider text-[#fad77b] font-medium mt-1">
-                  {unit.label}
+                <span className="font-hindi text-[10px] sm:text-xs tracking-wide text-[#fad77b] font-bold mt-1">
+                  {unit.hindi}
+                </span>
+                <span className="font-sans text-[8px] text-[#e8dfcb]/80 tracking-wider">
+                  {unit.en}
                 </span>
               </div>
             ))}

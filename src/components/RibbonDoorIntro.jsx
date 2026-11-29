@@ -70,16 +70,16 @@ export default function RibbonDoorIntro({ onComplete, onStartMusic }) {
         >
           <div className="flex items-center justify-center gap-2 mb-1.5">
             <span className="h-[1px] w-6 sm:w-10 bg-[#b3852b]/60" />
-            <span className="font-cinzel text-xs sm:text-sm tracking-[0.25em] text-[#7e5718] uppercase">
-              Auspicious Beginning
+            <span className="font-hindi text-xs sm:text-sm tracking-wider text-[#7e5718] font-bold">
+              ॥ श्री गणेशाय नमः ॥
             </span>
             <span className="h-[1px] w-6 sm:w-10 bg-[#b3852b]/60" />
           </div>
-          <h1 className="font-cinzel text-xl sm:text-3xl font-bold tracking-[0.14em] text-[#2f1f14] uppercase leading-tight">
-            House Warming Ceremony
+          <h1 className="font-hindiTitle text-2xl sm:text-4xl font-bold text-[#2f1f14] leading-tight drop-shadow-xs">
+            शुभ गृह प्रवेश
           </h1>
-          <p className="font-script text-3xl sm:text-5xl text-[#9b6f1e] -mt-1 font-normal tracking-wide">
-            Grand Ribbon Cutting
+          <p className="font-hindi text-xl sm:text-3xl text-[#9b6f1e] mt-0.5 font-bold tracking-wide">
+            ❖ सादर आमंत्रण ❖
           </p>
         </motion.div>
 
@@ -205,8 +205,8 @@ export default function RibbonDoorIntro({ onComplete, onStartMusic }) {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-3 w-3 bg-[#b3852b]"></span>
               </span>
-              <span className="font-sans font-semibold text-xs sm:text-sm tracking-wider uppercase text-[#3d2b1f]">
-                Tap Ribbon to Cut & Enter
+              <span className="font-hindi font-bold text-xs sm:text-sm tracking-wide text-[#3d2b1f]">
+                प्रवेश हेतु रिबन काटें (Tap to Cut & Enter)
               </span>
             </div>
           </motion.div>

@@ -1,21 +1,32 @@
-# Shubh Nivas - Housewarming Digital Invitation Website 🏡✨
+# शुभ गृह प्रवेश (Shubh Griha Pravesh) - Digital Invitation 🏡✨
 
-An interactive, responsive, and mobile-first traditional Indian **Housewarming (Griha Pravesh / Gruhapravesham) Ceremony** digital invitation website built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**.
+An interactive, responsive, and mobile-first traditional Indian **Housewarming (Griha Pravesh) Ceremony** digital invitation website for **14 दिसंबर 2026, फगवाड़ा (पंजाब)**.
+
+Built with **React 19**, **Vite**, **Tailwind CSS**, and **Framer Motion**.
+
+---
+
+## 🪔 Event Details
+
+- **समारोह**: शुभ गृह प्रवेश एवं पूजा
+- **दिनांक**: 14 दिसंबर 2026 (सोमवार)
+- **समय**: प्रातः 10:00 बजे से
+- **स्थान**: गली नंबर 4, रतनपुरा, फगवाड़ा (पंजाब)
 
 ---
 
 ## ✨ Features
 
-- 🎀 **Interactive Ribbon-Cutting Ceremony**: Gatekeeper screen featuring a traditional entryway door, scissors/chime sound, golden lighting burst, and confetti on ribbon cut.
-- 🎵 **Ceremonial Background Music**: Continuous traditional audio track with spinning music note pill, pulsing indicator, and an ambient Web Audio API synthesizer fallback.
-- 🌸 **Ambient Floating Petals & Leaves**: Gentle marigold petals and sacred leaves drifting continuously across the screen.
-- ॐ **Divine Blessing & Hosts**: Auspicious Om symbol, Lord Ganesha invocation, and hosts greeting card.
-- 📅 **Event Highlights & Calendar Sync**: Date, time, and ceremony card with a 1-tap **Add to Google Calendar** integration.
-- ⏳ **Live Countdown Timer**: Real-time days, hours, minutes, and seconds countdown to the ceremony.
-- 🪔 **Ceremony Itinerary & Timeline**: Detailed rituals breakdown from Ganapathi Homa to the festive lunch feast.
-- 📍 **Venue & Interactive Google Maps**: Location card with an embedded Google Map, directions link, and a 1-click **Copy Address** button.
-- 🖼️ **Glimpse of Our New Home Gallery**: Responsive card-based photo showcase with hover zoom transitions.
-- 📲 **Instant Sharing Modal**: One-tap **WhatsApp Share**, dynamically generated **QR Code** for mobile scanning, and **Copy Link** action.
+- 🎀 **Interactive Ribbon-Cutting Ceremony**: Gatekeeper screen with traditional Indian entrance door, scissor cut chime, golden burst, and celebratory confetti.
+- 🎵 **Ceremonial Background Music**: Continuous traditional audio track with floating pill, spinning note indicator, and Web Audio API synthesizer fallback.
+- 🌸 **Ambient Floating Petals & Leaves**: Gentle marigold petals and sacred leaves drifting across the screen.
+- ॐ **Divine Blessing & Shayari**: `॥ श्री गणेशाय नमः ॥`, poetic couplet ("घर नहीं, सपनों का आशियाना है..."), and heartfelt invitation note.
+- 📅 **Event Highlights & Calendar Sync**: 3-column card with 1-tap **Add to Google Calendar** integration.
+- ⏳ **Live Countdown Timer**: Real-time days, hours, minutes, and seconds countdown to **December 14, 2026, 10:00 AM**.
+- 🪔 **Ceremony Itinerary & Timeline**: Detailed rituals breakdown (Ganapati Pujan, Griha Pravesh Muhurtham, Havan & Katha, and Festive Feast).
+- 📍 **Venue & Google Maps**: Embedded Google Map for Phagwara with 1-click **Copy Address** and **Get Directions** buttons.
+- 🖼️ **Glimpse of Our New Home Gallery**: Responsive card-based photo showcase with hover zoom.
+- 📲 **Instant Sharing Modal**: One-tap **WhatsApp Share**, live **QR Code**, and **Copy Link** action.
 
 ---
 
@@ -23,7 +34,7 @@ An interactive, responsive, and mobile-first traditional Indian **Housewarming (
 
 - **Framework**: React 19
 - **Bundler & Dev Server**: Vite
-- **Styling**: Tailwind CSS
+- **Styling**: Tailwind CSS with custom Hindi fonts (Noto Serif Devanagari, Rozha One, Kalam)
 - **Animations**: Framer Motion & Canvas Confetti
 - **Icons**: Lucide React
 - **Audio**: HTML5 Audio + Web Audio API synthesizer fallback
@@ -47,10 +58,3 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ```bash
 npm run build
 ```
-
----
-
-## 📝 Customization
-
-All event details, hosts, timings, address, and gallery captions are cleanly organized in:
-`src/data/invitationData.js`

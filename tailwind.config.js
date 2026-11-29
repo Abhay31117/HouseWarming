@@ -7,9 +7,10 @@ export default {
   theme: {
     extend: {
       fontFamily: {
+        hindi: ['"Noto Serif Devanagari"', 'serif'],
+        hindiTitle: ['"Rozha One"', '"Yatra One"', 'serif'],
+        kalam: ['"Kalam"', 'cursive'],
         cinzel: ['Cinzel', 'serif'],
-        script: ['MonteCarlo', 'Alex Brush', 'Great Vibes', 'cursive'],
-        cormorant: ['Cormorant Garamond', 'serif'],
         sans: ['Plus Jakarta Sans', 'sans-serif'],
       },
       colors: {

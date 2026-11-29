@@ -6,7 +6,20 @@ export default function ShareModal({ isOpen, onClose }) {
   const [copied, setCopied] = useState(false);
   const currentUrl = typeof window !== 'undefined' ? window.location.href : 'https://shubh-nivas-housewarming.goinvity.com/';
 
-  const shareText = "We cordially invite you and your family to our House Warming Ceremony (Gruhapravesham Pooja) at Green Valley Homes, Mangalore. Please join us in our happiness: ";
+  const shareText = `॥ श्री गणेशाय नमः ॥
+शुभ गृह प्रवेश - सादर आमंत्रण 🏡✨
+
+"घर नहीं, सपनों का आशियाना है,
+आपके आशीर्वाद से इसे सजाना है।"
+
+माता पिता गुरु और ईश्वर की असीम कृपा एवं आप सभी के स्नेह से हम अपने नए घर में प्रवेश कर रहे हैं।
+
+📅 दिनांक: 14 दिसंबर 2026 (सोमवार)
+⏰ पूजा का समय: प्रातः 10:00 बजे से
+📍 स्थान: गली नंबर 4, रतनपुरा, फगवाड़ा
+
+कृपया अपने परिवार सहित पधारकर नवगृह को अपने शुभ आशीर्वाद से धन्य करें:
+`;
 
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl);
@@ -54,11 +67,11 @@ export default function ShareModal({ isOpen, onClose }) {
               <Share2 className="w-6 h-6" />
             </div>
 
-            <h3 className="font-cinzel text-lg font-bold text-[#2f1f14] uppercase">
-              Share Invitation
+            <h3 className="font-hindiTitle text-xl font-bold text-[#2f1f14]">
+              आमंत्रण शेयर करें
             </h3>
-            <p className="font-sans text-xs text-[#735e4e] mt-1 mb-4">
-              Invite friends & family to our House Warming Ceremony
+            <p className="font-hindi text-xs text-[#735e4e] mt-1 mb-4 font-medium">
+              शुभ गृह प्रवेश समारोह के लिए परिवार और मित्रों को आमंत्रित करें
             </p>
 
             {/* QR Code Container */}
@@ -68,8 +81,8 @@ export default function ShareModal({ isOpen, onClose }) {
                 alt="Invitation QR Code"
                 className="w-36 h-36 rounded-lg object-contain mx-auto"
               />
-              <p className="font-sans text-[10px] text-[#8c6729] font-medium mt-1">
-                Scan to open on mobile
+              <p className="font-hindi text-[11px] text-[#8c6729] font-bold mt-1.5">
+                मोबाइल से स्कैन करें
               </p>
             </div>
 
@@ -79,27 +92,27 @@ export default function ShareModal({ isOpen, onClose }) {
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={handleWhatsAppShare}
-                className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white font-sans text-sm font-semibold tracking-wide transition-all shadow-xs cursor-pointer"
+                className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white font-hindi text-sm font-bold tracking-wide transition-all shadow-xs cursor-pointer"
               >
                 <MessageSquare className="w-4 h-4 fill-white" />
-                <span>Share via WhatsApp</span>
+                <span>व्हाट्सएप पर शेयर करें (WhatsApp)</span>
               </motion.button>
 
               <motion.button
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={handleCopyLink}
-                className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-full bg-[#f4eed9] hover:bg-[#eae1c5] text-[#6b4c1b] border border-[#e2c585]/60 font-sans text-sm font-semibold tracking-wide transition-all shadow-xs cursor-pointer"
+                className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-full bg-[#f4eed9] hover:bg-[#eae1c5] text-[#6b4c1b] border border-[#e2c585]/60 font-hindi text-sm font-bold tracking-wide transition-all shadow-xs cursor-pointer"
               >
                 {copied ? (
                   <>
                     <Check className="w-4 h-4 text-emerald-600" />
-                    <span className="text-emerald-700">Link Copied!</span>
+                    <span className="text-emerald-700">लिंक कॉपी हो गया!</span>
                   </>
                 ) : (
                   <>
                     <Copy className="w-4 h-4 text-[#8c6729]" />
-                    <span>Copy Invitation Link</span>
+                    <span>आमंत्रण लिंक कॉपी करें</span>
                   </>
                 )}
               </motion.button>

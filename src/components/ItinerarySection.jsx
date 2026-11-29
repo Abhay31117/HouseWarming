@@ -34,11 +34,11 @@ export default function ItinerarySection({ itinerary }) {
             alt="Traditional Kalash"
             className="w-12 h-12 sm:w-14 sm:h-14 object-contain mb-2 select-none"
           />
-          <h2 className="font-cinzel text-base sm:text-xl font-bold tracking-[0.14em] text-[#2f1f14] uppercase">
-            Rituals & Itinerary
+          <h2 className="font-hindiTitle text-xl sm:text-2xl font-bold text-[#2f1f14]">
+            पूजा एवं कार्यक्रम विवरण
           </h2>
-          <p className="font-script text-2xl sm:text-3xl text-[#9b6f1e] -mt-1">
-            Ceremonial Order of Events
+          <p className="font-hindi text-xs sm:text-sm text-[#9b6f1e] mt-0.5 font-semibold">
+            14 दिसंबर 2026 (सोमवार) के शुभ अनुष्ठान
           </p>
         </div>
 
@@ -60,13 +60,13 @@ export default function ItinerarySection({ itinerary }) {
 
               {/* Event Content */}
               <div>
-                <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#f4eed9] border border-[#e2c585]/50 text-[#8c6729] font-sans font-bold text-[10px] sm:text-xs tracking-wide">
+                <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#f4eed9] border border-[#e2c585]/60 text-[#8c6729] font-hindi font-bold text-[11px] sm:text-xs">
                   {item.time}
                 </span>
-                <h3 className="font-serif font-bold text-sm sm:text-base text-[#3d2b1f] mt-1">
+                <h3 className="font-hindi font-bold text-sm sm:text-base text-[#3d2b1f] mt-1">
                   {item.title}
                 </h3>
-                <p className="font-sans text-xs sm:text-sm text-[#735e4e] mt-0.5 leading-relaxed">
+                <p className="font-hindi text-xs sm:text-sm text-[#735e4e] mt-0.5 leading-relaxed">
                   {item.desc}
                 </p>
               </div>
