@@ -37,8 +37,8 @@ export default function ItinerarySection({ itinerary }) {
           <h2 className="font-hindiTitle text-xl sm:text-2xl font-bold text-[#2f1f14]">
             पूजा एवं कार्यक्रम विवरण
           </h2>
-          <p className="font-hindi text-xs sm:text-sm text-[#9b6f1e] mt-0.5 font-semibold">
-            14 दिसंबर 2026 (सोमवार) के शुभ अनुष्ठान
+          <p className="font-hindi text-xs sm:text-sm text-[#9b6f1e] mt-0.5 font-bold">
+            14 दिसंबर 2026 (सोमवार) • प्रातः 10:00 बजे से
           </p>
         </div>
 
